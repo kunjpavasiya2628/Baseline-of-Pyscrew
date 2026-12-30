@@ -1,0 +1,35 @@
+{
+  "model": "AutoGluon_Tabular",
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.47000000000000003,
+      "std": 0.07607562027351471
+    },
+    "f1_macro": {
+      "mean": 0.4316737253738527,
+      "std": 0.06743554184302279
+    },
+    "recall_macro": {
+      "mean": 0.446875,
+      "std": 0.0728533951679673
+    },
+    "precision_macro": {
+      "mean": 0.44411907944996176,
+      "std": 0.059796131039622696
+    },
+    "balanced_accuracy": {
+      "mean": 0.446875,
+      "std": 0.0728533951679673
+    }
+  },
+  "total_time_s": 524.7,
+  "settings": {
+    "presets": "medium_quality",
+    "eval_metric": "f1_macro",
+    "time_limit_s_per_round": 600,
+    "features": "to001..to800 only"
+  }
+}

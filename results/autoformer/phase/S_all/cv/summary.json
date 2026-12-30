@@ -1,0 +1,53 @@
+{
+  "model": "Autoformer",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.3774,
+      "std": 0.01184651847590676
+    },
+    "f1_macro": {
+      "mean": 0.35592554814615135,
+      "std": 0.012956059408010564
+    },
+    "recall_macro": {
+      "mean": 0.3626875,
+      "std": 0.014897566915439581
+    },
+    "precision_macro": {
+      "mean": 0.36051730578241636,
+      "std": 0.012713694237277867
+    },
+    "balanced_accuracy": {
+      "mean": 0.3626875,
+      "std": 0.014897566915439581
+    }
+  },
+  "total_time_s": 915.9,
+  "settings": {
+    "implementation": "Time-Series-Library models/Autoformer.py encoder + flatten (library classification head) + linear layer",
+    "d_model": 64,
+    "n_heads": 4,
+    "e_layers": 2,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "factor": 3,
+    "moving_avg": 25,
+    "activation": "gelu",
+    "input": "4 steps (phases) x 12 values, StandardScaler",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights",
+    "grad_clip": 1.0,
+    "device": "mps",
+    "random_state": 42
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "model": "LSTM",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.53,
+      "std": 0.0878919791562347
+    },
+    "f1_macro": {
+      "mean": 0.5199579067482064,
+      "std": 0.0904874725925489
+    },
+    "recall_macro": {
+      "mean": 0.5359375,
+      "std": 0.09626826125468352
+    },
+    "precision_macro": {
+      "mean": 0.5379732092812588,
+      "std": 0.09371828781687472
+    },
+    "balanced_accuracy": {
+      "mean": 0.5359375,
+      "std": 0.09626826125468352
+    }
+  },
+  "total_time_s": 15.0,
+  "settings": {
+    "input": "4 steps (phases) x 12 values, StandardScaler",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights",
+    "grad_clip": 1.0,
+    "device": "cpu",
+    "random_state": 42
+  }
+}

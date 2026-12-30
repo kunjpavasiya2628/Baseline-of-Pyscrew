@@ -1,0 +1,36 @@
+{
+  "model": "MLP",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.36490000000000006,
+      "std": 0.016307666908543354
+    },
+    "f1_macro": {
+      "mean": 0.33894809830637385,
+      "std": 0.01686952019519479
+    },
+    "recall_macro": {
+      "mean": 0.339375,
+      "std": 0.01720623978386911
+    },
+    "precision_macro": {
+      "mean": 0.34480119856484387,
+      "std": 0.01756653948373794
+    },
+    "balanced_accuracy": {
+      "mean": 0.339375,
+      "std": 0.01720623978386911
+    }
+  },
+  "total_time_s": 99.8,
+  "settings": {
+    "pipeline": "StandardScaler -> MLP",
+    "hyperparameters": "library defaults (as in the paper)",
+    "random_state": 42
+  }
+}

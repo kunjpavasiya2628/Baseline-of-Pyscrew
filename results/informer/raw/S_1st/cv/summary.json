@@ -1,0 +1,53 @@
+{
+  "model": "Informer",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.4875,
+      "std": 0.06519202405202647
+    },
+    "f1_macro": {
+      "mean": 0.4489026706894611,
+      "std": 0.07388616161817152
+    },
+    "recall_macro": {
+      "mean": 0.478125,
+      "std": 0.05833798344560771
+    },
+    "precision_macro": {
+      "mean": 0.4692220626595627,
+      "std": 0.09101631067967363
+    },
+    "balanced_accuracy": {
+      "mean": 0.478125,
+      "std": 0.05833798344560771
+    }
+  },
+  "total_time_s": 143.9,
+  "settings": {
+    "implementation": "Time-Series-Library models/Informer.py encoder + average over steps + linear layer",
+    "d_model": 64,
+    "n_heads": 4,
+    "e_layers": 2,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "factor": 3,
+    "moving_avg": 25,
+    "activation": "gelu",
+    "input": "torque averaged 800 -> 200 steps, z-score",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights",
+    "grad_clip": 1.0,
+    "device": "mps",
+    "random_state": 42
+  }
+}

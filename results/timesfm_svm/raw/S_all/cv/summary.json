@@ -1,0 +1,48 @@
+{
+  "model": "TimesFM_svm",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.4303,
+      "std": 0.00994786409235672
+    },
+    "f1_macro": {
+      "mean": 0.41381392570309855,
+      "std": 0.009868697196828893
+    },
+    "recall_macro": {
+      "mean": 0.40975,
+      "std": 0.010304731922762454
+    },
+    "precision_macro": {
+      "mean": 0.42244461077355133,
+      "std": 0.008837498211180253
+    },
+    "balanced_accuracy": {
+      "mean": 0.40975,
+      "std": 0.010304731922762454
+    }
+  },
+  "total_time_s": 850.8,
+  "settings": {
+    "pretrained_model": "google/timesfm-2.5-200m-pytorch",
+    "weights": "frozen (not changed)",
+    "input": "800 raw torque values",
+    "normalisation": "built into the model (per curve)",
+    "embedding": "mean over the patch vectors",
+    "classifier": "StandardScaler + SVC(rbf)",
+    "C_grid": [
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "C_selection": "3-fold grid search inside the training folds",
+    "random_state": 42
+  }
+}

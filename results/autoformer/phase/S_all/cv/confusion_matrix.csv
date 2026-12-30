@@ -1,0 +1,9 @@
+,001_control-group,101_used-upper-workpiece,201_lubricant-water,202_lubricant-oil-based,301_sanding-coarse,302_sanding-fine,401_plastic-adhesive,402_surface-chipped
+001_control-group,1034,401,134,60,63,62,156,90
+101_used-upper-workpiece,716,711,171,39,34,37,201,91
+201_lubricant-water,134,124,296,26,29,40,176,175
+202_lubricant-oil-based,66,10,19,508,175,159,15,48
+301_sanding-coarse,73,9,13,234,331,234,49,57
+302_sanding-fine,65,15,15,266,307,250,41,41
+401_plastic-adhesive,116,83,142,42,59,43,320,195
+402_surface-chipped,98,56,177,71,46,49,179,324

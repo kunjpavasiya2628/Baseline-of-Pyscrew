@@ -1,0 +1,13 @@
+# Environment .venv-ml (Python 3.12): all models (src/, src/models/)
+autogluon.tabular[all]==1.6.3
+torch==2.10.0
+aeon==1.6.0
+scikit-learn==1.9.1
+xgboost==3.3.0
+numpy==2.3.5
+pandas==2.3.3
+einops==0.8.2          # needed by the Time-Series-Library models
+matplotlib==3.11.2
+tabpfn==10.5.0         # TabPFN foundation model (weights: TabPFN-3.5, login once)
+chronos-forecasting==3.0.0   # Chronos-3 foundation model
+timesfm[torch]==3.0.2        # TimesFM 2.5 foundation model

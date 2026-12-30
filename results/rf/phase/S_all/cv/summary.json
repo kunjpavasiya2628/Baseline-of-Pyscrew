@@ -1,0 +1,36 @@
+{
+  "model": "RF",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.39990000000000003,
+      "std": 0.0024779023386727757
+    },
+    "f1_macro": {
+      "mean": 0.37001671995019175,
+      "std": 0.004370217793662599
+    },
+    "recall_macro": {
+      "mean": 0.367625,
+      "std": 0.0031536189528857117
+    },
+    "precision_macro": {
+      "mean": 0.3880885751175545,
+      "std": 0.0053745599594719005
+    },
+    "balanced_accuracy": {
+      "mean": 0.367625,
+      "std": 0.0031536189528857117
+    }
+  },
+  "total_time_s": 1.6,
+  "settings": {
+    "pipeline": "StandardScaler -> RF",
+    "hyperparameters": "library defaults (as in the paper)",
+    "random_state": 42
+  }
+}

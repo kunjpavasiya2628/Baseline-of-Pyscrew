@@ -1,0 +1,44 @@
+{
+  "model": "LSTM",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.5549999999999999,
+      "std": 0.028062430400804566
+    },
+    "f1_macro": {
+      "mean": 0.5225403455609607,
+      "std": 0.04401940340039074
+    },
+    "recall_macro": {
+      "mean": 0.54375,
+      "std": 0.03878023014372143
+    },
+    "precision_macro": {
+      "mean": 0.5502634729821262,
+      "std": 0.05910944931571788
+    },
+    "balanced_accuracy": {
+      "mean": 0.54375,
+      "std": 0.03878023014372143
+    }
+  },
+  "total_time_s": 9586.9,
+  "settings": {
+    "input": "torque averaged 800 -> 200 steps, z-score",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights",
+    "grad_clip": 1.0,
+    "device": "cpu",
+    "random_state": 42
+  }
+}

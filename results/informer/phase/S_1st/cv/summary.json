@@ -1,0 +1,53 @@
+{
+  "model": "Informer",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.5875,
+      "std": 0.0873212459828649
+    },
+    "f1_macro": {
+      "mean": 0.5886525685758246,
+      "std": 0.07697936382058479
+    },
+    "recall_macro": {
+      "mean": 0.5984375,
+      "std": 0.09132274497626537
+    },
+    "precision_macro": {
+      "mean": 0.6206115905293538,
+      "std": 0.0622085328241666
+    },
+    "balanced_accuracy": {
+      "mean": 0.5984375,
+      "std": 0.09132274497626537
+    }
+  },
+  "total_time_s": 65.2,
+  "settings": {
+    "implementation": "Time-Series-Library models/Informer.py encoder + average over steps + linear layer",
+    "d_model": 64,
+    "n_heads": 4,
+    "e_layers": 2,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "factor": 3,
+    "moving_avg": 25,
+    "activation": "gelu",
+    "input": "4 steps (phases) x 12 values, StandardScaler",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights",
+    "grad_clip": 1.0,
+    "device": "mps",
+    "random_state": 42
+  }
+}

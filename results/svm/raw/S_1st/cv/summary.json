@@ -1,0 +1,36 @@
+{
+  "model": "SVM",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.4125,
+      "std": 0.08023403267940607
+    },
+    "f1_macro": {
+      "mean": 0.36819476542376023,
+      "std": 0.06390266189070762
+    },
+    "recall_macro": {
+      "mean": 0.371875,
+      "std": 0.07136367029168272
+    },
+    "precision_macro": {
+      "mean": 0.4160069506642783,
+      "std": 0.05090621257660104
+    },
+    "balanced_accuracy": {
+      "mean": 0.371875,
+      "std": 0.07136367029168272
+    }
+  },
+  "total_time_s": 0.0,
+  "settings": {
+    "pipeline": "StandardScaler -> SVM",
+    "hyperparameters": "library defaults (as in the paper)",
+    "random_state": 42
+  }
+}

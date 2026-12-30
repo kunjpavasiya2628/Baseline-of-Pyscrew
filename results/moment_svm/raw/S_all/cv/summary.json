@@ -1,0 +1,49 @@
+{
+  "model": "MOMENT_svm",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.43810000000000004,
+      "std": 0.013473678042761759
+    },
+    "f1_macro": {
+      "mean": 0.4165613892306842,
+      "std": 0.014813121623857983
+    },
+    "recall_macro": {
+      "mean": 0.4154375,
+      "std": 0.013679649575190134
+    },
+    "precision_macro": {
+      "mean": 0.4240772729975125,
+      "std": 0.01772992049747355
+    },
+    "balanced_accuracy": {
+      "mean": 0.4154375,
+      "std": 0.013679649575190134
+    }
+  },
+  "total_time_s": 552.8,
+  "settings": {
+    "pretrained_model": "AutonLab/MOMENT-1-large",
+    "encoder": "frozen",
+    "input": "800 -> 512 (linear interpolation)",
+    "normalisation": "RevIN per curve (MOMENT built-in)",
+    "embedding": "mean over 64 patches (1024)",
+    "method": "svm",
+    "random_state": 42,
+    "classifier": "StandardScaler + SVC(rbf)",
+    "C_grid": [
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "C_selection": "3-fold grid search inside the training folds"
+  }
+}

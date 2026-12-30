@@ -1,0 +1,38 @@
+{
+  "model": "TabPFN",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.4974,
+      "std": 0.010106433594498105
+    },
+    "f1_macro": {
+      "mean": 0.47673118854669616,
+      "std": 0.010262397271753999
+    },
+    "recall_macro": {
+      "mean": 0.4779375,
+      "std": 0.010448160723304368
+    },
+    "precision_macro": {
+      "mean": 0.48787633307110906,
+      "std": 0.009042385271084596
+    },
+    "balanced_accuracy": {
+      "mean": 0.4779375,
+      "std": 0.010448160723304368
+    }
+  },
+  "total_time_s": 257.5,
+  "settings": {
+    "pretrained_model": "TabPFN-3.5 (tabpfn default)",
+    "package": "tabpfn",
+    "hyperparameters": "defaults",
+    "preprocessing": "TabPFN built-in (fitted on training rows)",
+    "random_state": 42
+  }
+}

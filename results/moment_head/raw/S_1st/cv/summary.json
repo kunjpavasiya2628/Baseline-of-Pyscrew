@@ -1,0 +1,48 @@
+{
+  "model": "MOMENT_head",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_1st",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.42750000000000005,
+      "std": 0.061947558466819326
+    },
+    "f1_macro": {
+      "mean": 0.34862573206495673,
+      "std": 0.06927847825042394
+    },
+    "recall_macro": {
+      "mean": 0.3953125,
+      "std": 0.06339207117218998
+    },
+    "precision_macro": {
+      "mean": 0.40542871800523406,
+      "std": 0.08833655671793432
+    },
+    "balanced_accuracy": {
+      "mean": 0.3953125,
+      "std": 0.06339207117218998
+    }
+  },
+  "total_time_s": 598.5,
+  "settings": {
+    "pretrained_model": "AutonLab/MOMENT-1-large",
+    "encoder": "frozen",
+    "input": "800 -> 512 (linear interpolation)",
+    "normalisation": "RevIN per curve (MOMENT built-in)",
+    "embedding": "mean over 64 patches (1024)",
+    "method": "head",
+    "random_state": 42,
+    "head": "MOMENT ClassificationHead (dropout 0.1 + linear 1024 -> 8)",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights"
+  }
+}

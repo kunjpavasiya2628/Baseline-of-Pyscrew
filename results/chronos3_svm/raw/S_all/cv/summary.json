@@ -1,0 +1,48 @@
+{
+  "model": "Chronos3_svm",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.4425,
+      "std": 0.009252026804976311
+    },
+    "f1_macro": {
+      "mean": 0.4252419589851205,
+      "std": 0.012997811266611101
+    },
+    "recall_macro": {
+      "mean": 0.4220625,
+      "std": 0.012488432147391457
+    },
+    "precision_macro": {
+      "mean": 0.4319232789637334,
+      "std": 0.01427056354117936
+    },
+    "balanced_accuracy": {
+      "mean": 0.4220625,
+      "std": 0.012488432147391457
+    }
+  },
+  "total_time_s": 583.8,
+  "settings": {
+    "pretrained_model": "amazon/chronos-3-base",
+    "weights": "frozen (not changed)",
+    "input": "800 raw torque values",
+    "normalisation": "built into the model (per curve)",
+    "embedding": "mean over the patch vectors",
+    "classifier": "StandardScaler + SVC(rbf)",
+    "C_grid": [
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "C_selection": "3-fold grid search inside the training folds",
+    "random_state": 42
+  }
+}

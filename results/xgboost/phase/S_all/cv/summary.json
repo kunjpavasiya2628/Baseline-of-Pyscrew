@@ -1,0 +1,36 @@
+{
+  "model": "XGBoost",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.4083,
+      "std": 0.009987992791347006
+    },
+    "f1_macro": {
+      "mean": 0.38664782942895065,
+      "std": 0.014633327280973107
+    },
+    "recall_macro": {
+      "mean": 0.38256249999999997,
+      "std": 0.013570418195472072
+    },
+    "precision_macro": {
+      "mean": 0.396821130771802,
+      "std": 0.014903219641882398
+    },
+    "balanced_accuracy": {
+      "mean": 0.38256249999999997,
+      "std": 0.013570418195472072
+    }
+  },
+  "total_time_s": 7.0,
+  "settings": {
+    "pipeline": "StandardScaler -> XGBoost",
+    "hyperparameters": "library defaults (as in the paper)",
+    "random_state": 42
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "model": "LSTM_FCN",
+  "features": "raw",
+  "n_features": 800,
+  "subset": "S_1st",
+  "mode": "test",
+  "n_rounds": 1,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.61,
+      "std": 0.0
+    },
+    "f1_macro": {
+      "mean": 0.6007159083195561,
+      "std": 0.0
+    },
+    "recall_macro": {
+      "mean": 0.625,
+      "std": 0.0
+    },
+    "precision_macro": {
+      "mean": 0.5961425727050726,
+      "std": 0.0
+    },
+    "balanced_accuracy": {
+      "mean": 0.625,
+      "std": 0.0
+    }
+  },
+  "total_time_s": 166.3,
+  "settings": {
+    "input": "torque averaged 800 -> 200 steps, z-score",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "max_epochs": 100,
+    "patience": 20,
+    "early_stopping": "macro F1 on 15% of the training folds",
+    "loss": "cross entropy with balanced class weights",
+    "grad_clip": 1.0,
+    "device": "cpu",
+    "random_state": 42
+  }
+}

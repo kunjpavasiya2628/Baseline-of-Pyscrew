@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+.venv-ml/
+.venv-moment/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large / re-creatable data
+# pyscrew download (re-created by src/data/load_data.py)
+data/
+# AutoGluon models, deleted after each CV round
+models_saved/
+
+# Foundation-model embeddings (re-created by the model scripts, ~165 MB)
+datasets/*_embeddings_*.npz
+
+# Time-Series-Library is cloned separately (see README)
+external/

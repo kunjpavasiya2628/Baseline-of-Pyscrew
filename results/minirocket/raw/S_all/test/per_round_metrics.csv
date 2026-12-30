@@ -1,0 +1,2 @@
+round,n_train,n_eval,accuracy,f1_macro,recall_macro,precision_macro,balanced_accuracy,time_s
+test,10000,2500,0.5368,0.520428092132078,0.5177499999999999,0.5303792997626959,0.5177499999999999,266.4

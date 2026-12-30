@@ -1,0 +1,16 @@
+model,family,raw_S_1st_f1_macro_mean,raw_S_1st_f1_macro_std,raw_S_1st_recall_macro_mean,raw_S_1st_recall_macro_std,raw_S_1st_accuracy_mean,raw_S_1st_accuracy_std,raw_S_all_f1_macro_mean,raw_S_all_f1_macro_std,raw_S_all_recall_macro_mean,raw_S_all_recall_macro_std,raw_S_all_accuracy_mean,raw_S_all_accuracy_std,phase_S_1st_f1_macro_mean,phase_S_1st_f1_macro_std,phase_S_1st_recall_macro_mean,phase_S_1st_recall_macro_std,phase_S_1st_accuracy_mean,phase_S_1st_accuracy_std,phase_S_all_f1_macro_mean,phase_S_all_f1_macro_std,phase_S_all_recall_macro_mean,phase_S_all_recall_macro_std,phase_S_all_accuracy_mean,phase_S_all_accuracy_std
+AutoGluon Tabular,AutoML (tabular),43.17,6.74,44.69,7.29,47.0,7.61,36.75,2.0,36.39,2.06,39.62,1.86,60.22,7.17,59.69,7.47,59.75,7.56,41.19,0.84,40.73,0.89,43.47,0.79
+MiniRocket,Time-series classifier,68.78,6.24,68.91,6.14,69.25,4.91,52.19,1.11,51.89,0.98,53.75,0.86,53.29,4.64,53.75,5.07,54.5,4.65,33.53,1.4,33.39,1.38,37.09,1.39
+Random Forest,Classical ML,45.21,8.05,45.62,7.95,47.0,7.81,33.68,1.47,33.36,1.31,37.46,1.4,60.45,6.77,60.47,7.47,61.0,7.64,37.0,0.44,36.76,0.32,39.99,0.25
+XGBoost,Classical ML,43.19,7.24,45.16,7.85,47.25,8.27,35.03,0.69,34.41,0.73,37.76,0.89,61.76,5.84,62.19,6.1,63.5,6.68,38.66,1.46,38.26,1.36,40.83,1.0
+MLP,Classical ML,42.64,5.72,43.44,6.16,45.25,7.09,33.89,1.69,33.94,1.72,36.49,1.63,62.64,7.67,62.81,8.16,61.5,8.85,37.37,1.33,37.36,1.17,39.86,0.96
+SVM,Classical ML,36.82,6.39,37.19,7.14,41.25,8.02,33.06,0.95,32.88,0.8,37.12,0.82,57.4,7.63,57.66,7.42,58.5,6.77,32.67,1.14,33.17,0.97,37.93,0.8
+Improved LSTM,Recurrent network,52.25,4.4,54.37,3.88,55.5,2.81,,,,,,,52.0,9.05,53.59,9.63,53.0,8.79,36.07,1.5,36.51,1.34,37.81,1.59
+LSTM-FCN,Recurrent network,60.46,2.29,61.25,2.13,60.75,3.02,,,,,,,58.81,5.11,59.38,5.83,56.5,5.78,36.01,0.28,36.51,0.51,37.85,0.28
+Informer,Transformer,44.89,7.39,47.81,5.83,48.75,6.52,35.41,1.01,36.12,0.52,38.27,0.74,58.87,7.7,59.84,9.13,58.75,8.73,36.55,0.74,36.97,0.9,38.6,0.87
+Autoformer,Transformer,20.32,3.37,22.81,2.9,25.25,1.84,27.44,0.98,27.79,1.17,28.78,1.16,59.51,5.9,60.16,6.76,58.5,6.34,35.59,1.3,36.27,1.49,37.74,1.18
+MOMENT + own head,Foundation model,34.86,6.93,39.53,6.34,42.75,6.19,33.98,0.73,34.18,0.68,36.32,0.69,,,,,,,,,,,,
+MOMENT + SVM,Foundation model,54.32,4.62,54.53,4.9,56.0,4.64,41.66,1.48,41.54,1.37,43.81,1.35,,,,,,,,,,,,
+Chronos-3 + SVM,Foundation model,55.01,5.13,55.31,5.75,56.0,5.88,42.52,1.3,42.21,1.25,44.25,0.93,,,,,,,,,,,,
+TimesFM 2.5 + SVM,Foundation model,39.83,5.04,38.75,5.36,41.0,5.21,41.38,0.99,40.98,1.03,43.03,0.99,,,,,,,,,,,,
+TabPFN-3.5,Foundation model,58.89,8.06,59.69,7.9,60.75,7.69,,,,,,,68.43,3.05,68.75,3.92,69.0,4.5,47.67,1.03,47.79,1.04,49.74,1.01

@@ -1,0 +1,5 @@
+# Environment .venv-moment (Python 3.11): MOMENT foundation model (src/models/moment_model.py)
+# momentfm pins old versions (numpy 1.25.2, transformers 4.33.3), so it has its own environment.
+momentfm==0.1.4
+pandas
+scikit-learn

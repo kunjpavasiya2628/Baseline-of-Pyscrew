@@ -1,0 +1,38 @@
+{
+  "model": "MiniRocket",
+  "features": "phase",
+  "n_features": 36,
+  "subset": "S_all",
+  "mode": "cv",
+  "n_rounds": 5,
+  "metrics": {
+    "accuracy": {
+      "mean": 0.3709,
+      "std": 0.013933413077921732
+    },
+    "f1_macro": {
+      "mean": 0.33527497985072524,
+      "std": 0.014046812188987136
+    },
+    "recall_macro": {
+      "mean": 0.33387500000000003,
+      "std": 0.013844279053096282
+    },
+    "precision_macro": {
+      "mean": 0.35447580515697497,
+      "std": 0.014302608197877572
+    },
+    "balanced_accuracy": {
+      "mean": 0.33387500000000003,
+      "std": 0.013844279053096282
+    }
+  },
+  "total_time_s": 305.6,
+  "settings": {
+    "library": "aeon",
+    "n_kernels": 10000,
+    "classifier": "RidgeClassifierCV (aeon default)",
+    "random_state": 42,
+    "scaling": "none"
+  }
+}

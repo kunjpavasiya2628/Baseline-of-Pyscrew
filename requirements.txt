@@ -1,0 +1,5 @@
+# Environment .venv (Python 3.15): data download, analysis, dataset building (src/data/)
+pyscrew>=1.2.4
+numpy
+pandas
+matplotlib
