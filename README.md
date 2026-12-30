@@ -3,6 +3,22 @@
 Baselines for classifying the 8 surface conditions of PyScrew scenario s02 from the torque curve.
 Progress, results and to-do list: see **PROGRESS.md**.
 
+## Results
+
+Macro F1 in %. CV = mean ± std over 5 folds on the 80 % training part. Test = one final run on the locked 20 % test set.
+
+| Model | Input | CV, first use | CV, all runs | Test, first use | Test, all runs |
+|---|---|---|---|---|---|
+| MiniRocket | raw torque | **68.8 ± 6.2** | **52.2 ± 1.1** | **77.9** | **52.0** |
+| TabPFN-3.5 | phase features | 68.4 ± 3.1 | 47.7 ± 1.0 | 67.8 | 40.7 |
+| LSTM-FCN | raw torque | 60.5 ± 2.3 | – | 60.1 | – |
+| AutoGluon Tabular | phase features | 60.2 ± 7.2 | 41.2 ± 0.8 | 63.7 | 40.0 |
+| Chronos-3 + SVM | raw torque | 55.0 ± 5.1 | 42.5 ± 1.3 | 57.9 | 45.3 |
+
+Published MLP reference (West et al. 2024): 51.4 for first use, 38.8 for all runs. The splits are not necessarily the same.
+
+These are the five models chosen for the final test. All 15 models: [results/final_cv_table.md](results/final_cv_table.md)
+
 ## Folder structure
 
 ```
@@ -33,7 +49,7 @@ pyscrew-baseline/
 ├── splits/                   split_<subset>.csv, cv5_<subset>.csv
 ├── results/                  results/<model>/<raw|phase>/<subset>/<cv|test>/
 ├── plots/                    data analysis plots
-├── papers/                   reference papers (PDF)
+├── papers/                   reference papers (links)
 └── external/Time-Series-Library/   original Informer/Autoformer code (unchanged)
 ```
 
